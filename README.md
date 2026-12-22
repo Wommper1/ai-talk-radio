@@ -1,5 +1,7 @@
 # Local Talk Radio
 
+By The Level Everything Company.
+
 Two AI hosts talk to each other and the station turns the conversation into a
 finished radio show, with voices, music beds, station idents, commercial breaks
 and a timecoded transcript.
