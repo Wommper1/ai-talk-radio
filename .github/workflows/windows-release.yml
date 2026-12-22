@@ -33,8 +33,10 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          # The Node.js that ends up inside the zip.
+          # The Node.js that ends up inside the zip. check-latest fetches the newest
+          # 24.x, so the download never ships an older one cached on the runner.
           node-version: 24
+          check-latest: true
           cache: npm
 
       - run: npm ci
